@@ -1,0 +1,278 @@
+body{
+    /* margin: 8px; */
+    margin: 0px;
+    /* padding: 30px; */
+}
+header{
+    height: 10vh;
+    background-color:#0d0d0d ;
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    height: 47px;
+    /* height: 7vh; */
+    border: 2px solid white;
+    border-radius: 50%;
+    margin:5px 0 5px 25px;
+
+}
+.iconcontainer{
+    
+    width: 65%;
+}
+.iconcontainer i{
+    margin-right: 10px;
+    font-size: 25px;
+}
+nav{
+    height: 4vh;
+    background-color:#3e3e5e;
+    /* background-color: #1a1a1a; */
+    display: flex;
+  
+}
+nav a{
+    color: #D3D3D3;
+    flex-basis: 20%;
+    border-right: 1px solid #E6E6FA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+nav a:hover{
+    background-color: #262626;
+    color: #FFDAB9;
+    font-size: 22px;
+    font-family: monospace;
+    font-weight: 600px;
+
+    transition: all linear  0.5s;
+
+    
+}
+
+aside{
+    height: 76vh;
+    background-color: #e4e4e8;
+    width: 10vw;
+    text-decoration: none;
+    
+    
+}
+/* target is a pseudo class */
+.s1:target{
+    background-color: chocolate;
+}
+.s2:target{
+    background-color: coral;
+}
+.s3:target{
+    background-color: darkgoldenrod;
+}
+.s4:target{
+    background-color: darkslateblue;
+}
+/* pseudo element */
+p::first-line{
+    color: #262626;
+    background-color: #FFDAB9;
+}
+p::before{
+    content: "Surya";
+    color: cadetblue;
+}
+p::after{
+    content: "Pratap";
+    color: cadetblue;
+}
+.leftmenu a{
+  display: block;
+  height : 9.5vh;
+  border : 1px solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  overflow: auto;
+
+
+
+}
+
+.rightmenu a{
+    display: block;
+    height: 9.5vh;
+    border: 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+   
+}
+.leftmenu  a:hover{
+    background-color: #3e3e5e;
+    color: #E6E6FA;
+    font-size: 25px;
+    color: orange;
+    border: 2px solid #FFD700;
+   
+}
+.rightmenu a:hover{
+    background-color: #3e3e5e;
+    color: #E6E6FA;
+    font-size: 25px;
+    color: orange;
+    border: 2px solid #FFD700;
+}
+
+main{
+    height:76vh;
+    background-color:#f7f7f9;
+    width: 80vw;
+    padding: 5px;
+    overflow: auto;
+    
+}
+/* css for s1 */
+.s1{
+ 
+    display: flex;
+    flex-direction: row;
+    border: 1px solid navy;
+}
+
+.s1 img{
+    height: 200px;
+    width: 200px; 
+    flex-basis: 20%;
+    border: 1px solid #2a2a2a;
+    border-radius: 50%;
+    margin: 5px 10px 10px 5px;
+    padding: 3px;
+  
+}
+.s1 p{
+    flex-basis: 80%;
+}
+.s2{
+    border: 1px solid navy;
+    display: flex;
+    flex-direction: row;
+}
+.s1 p{
+    flex-basis: 80%;
+}
+.s2 img{
+    height: 200px;
+     width: 200px; 
+    flex-basis: 20%;
+    border: 1px solid #2a2a2a;
+    border-radius: 50%;
+    margin: 5px 10px 10px 5px;
+    padding: 3px;
+   
+}
+.s2 p{
+    flex-basis: 80%;
+}
+
+
+ /* ----------------------------- */
+ .s3{
+ 
+    display: flex;
+    flex-direction: row;
+    border: 1px solid navy;
+}
+
+.s3 img{
+    height: 200px;
+    width: 200px; 
+    flex-basis: 20%;
+    border: 1px solid #2a2a2a;
+    border-radius: 50%;
+    margin: 5px 10px 10px 5px;
+    padding: 3px;
+}
+.s3 p{
+    flex-basis: 80%;
+}
+/* ------------------------------------ */
+
+.s4{
+ 
+    display: flex;
+    flex-direction: row;
+    border: 1px solid navy;
+}
+
+.s4 img{
+    height: 200px;
+    width: 200px; 
+    flex-basis: 20%;
+    border: 1px solid #2a2a2a;
+    border-radius: 50%;
+    margin: 5px 10px 10px 5px;
+    padding: 3px;
+
+}
+.s4 p{
+    flex-basis: 80%;
+}
+footer{
+    height: 10vh;
+    background-color: #262626;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: monospace;
+}
+/* .container{
+    display: flex;
+    flex-direction: row;
+    height: 76vh;
+} */
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+     flex-direction: row; 
+    height: calc(100vh - 24vh); /* Adjust height based on header, nav, and footer */
+}
+
+
+/* For a hover effect on the text over a #3e3e5e background, here are some vibrant yet soft color choices that will stand out without overwhelming the dark background:
+
+Bright Cyan (#00FFFF) - A lively color that draws attention.
+Electric Blue (#7DF9FF) - Slightly softer than cyan, but still bright enough to be noticeable.
+Lavender (#E6E6FA) - A subtle, light lavender that keeps a cohesive look with the background.
+Soft Peach (#FFDAB9) - A warm, gentle contrast that adds a bit of warmth on hover.
+Light Gold (#FFD700) - A rich and vibrant choice that adds elegance and visibility. */
+
+/* 
+
+
+Here’s a fully dark theme design for your webpage. The colors include:
+
+Header: Deep Black #0d0d0d (to make icons pop)
+Navigation Bar: Dark Slate Gray #1a1a1a
+Main Content Area: Dark Charcoal #2a2a2a
+Side Menu: Muted Black-Gray #1f1f1f
+
+Footer: Dark Anthracite Gray #262626 */
+
+/* * { box-sizing: border-box; }
+This line sets the box-sizing property to border-box for all elements (* means every element on the page). Normally, the default box-sizing is content-box, which means the width and height apply only to the content area, excluding padding and borders. By setting box-sizing: border-box, padding and borders are included in the width and height of elements, making layout calculations simpler and preventing overflow issues. */
+
+/* height: calc(100vh - 24vh); sets the height of .container based on the viewport height (100vh), minus the combined height of the header, nav, and footer (24vh). This ensures the main content area fits perfectly within the viewport, filling the remaining space below the header and above the footer without causing overlap. */
